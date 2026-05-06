@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Air Selangor AI Transformation Strategy 2026 | BCG</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#f0f7ff;--surface:#ffffff;--surface2:#e8f0fe;--text:#0f172a;--text2:#475569;--border:#cbd5e1;
+  --blue:#0052cc;--blue2:#dbeafe;--green:#059669;--shadow:0 4px 24px rgba(0,102,204,.12);
+  --nav:#ffffffee;--card:#ffffff;
+}
+[data-theme="dark"]{
+  --bg:#050c1a;--surface:#0d1b2e;--surface2:#112240;--text:#e2e8f0;--text2:#94a3b8;--border:#1e3a5f;
+  --blue:#60a5fa;--blue2:#1e3a5f;--green:#34d399;--shadow:0 4px 24px rgba(0,0,0,.5);
+  --nav:#050c1aee;--card:#0d1b2e;
+}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);transition:background .3s,color .3s}
+::-webkit-scrollbar{width:7px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--border);border-radius:4px}
+::-webkit-scrollbar-thumb:hover{background:var(--blue)}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;align-items:center;justify-content:space-between;padding:.85rem 2rem;background:var(--nav);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);transition:background .3s}
+.nav-brand{display:flex;align-items:center;gap:.75rem;font-weight:800;font-size:1.05rem;color:var(--blue);text-decoration:none}
+.nav-brand .logo-icon{font-size:1.6rem}
+.bcg-pill{background:#00a651;color:#fff;font-size:.65rem;font-weight:700;padding:2px 8px;border-radius:4px;letter-spacing:.5px}
+.nav-links{display:flex;gap:1.5rem;list-style:none}
+.nav-links a{color:var(--text2);text-decoration:none;font-size:.88rem;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--blue)}
+.theme-btn{display:flex;align-items:center;gap:6px;background:var(--surface2);border:1px solid var(--border);border-radius:50px;padding:6px 14px;cursor:pointer;font-size:.85rem;color:var(--text);transition:all .2s}
+.theme-btn:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+@media(max-width:768px){.nav-links{display:none}}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;background:linear-gradient(135deg,#003d99 0%,#0052cc 30%,#006633 70%,#004d26 100%);padding:100px 2rem 4rem}
+.hero-waves{position:absolute;bottom:0;left:0;right:0;height:200px;overflow:hidden}
+.hero-waves svg{position:absolute;bottom:0;width:200%;animation:wave-move 10s linear infinite}
+.hero-waves svg:nth-child(2){animation-duration:14s;animation-direction:reverse;opacity:.5}
+@keyframes wave-move{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.hero-particles{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.particle{position:absolute;border-radius:50%;background:rgba(255,255,255,.15);animation:float-up linear infinite}
+@keyframes float-up{0%{transform:translateY(100vh) scale(0);opacity:0}10%{opacity:1}90%{opacity:.5}100%{transform:translateY(-100px) scale(1);opacity:0}}
+.hero-content{position:relative;z-index:2;max-width:950px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#fff;padding:8px 22px;border-radius:50px;font-size:.82rem;font-weight:600;margin-bottom:2rem;backdrop-filter:blur(10px)}
+.hero h1{font-size:clamp(2.2rem,5.5vw,4.2rem);font-weight:900;color:#fff;line-height:1.08;margin-bottom:1.5rem;text-shadow:0 2px 20px rgba(0,0,0,.25)}
+.hero h1 .gold{background:linear-gradient(90deg,#FFD700,#FFA500);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{font-size:1.15rem;color:rgba(255,255,255,.88);line-height:1.75;margin-bottom:2.5rem;max-width:720px;margin-left:auto;margin-right:auto}
+.hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:3rem}
+.btn-w{background:#fff;color:#0052cc;padding:13px 30px;border-radius:50px;font-weight:700;text-decoration:none;font-size:.95rem;transition:all .3s;display:inline-flex;align-items:center;gap:7px;box-shadow:0 4px 20px rgba(0,0,0,.2)}
+.btn-w:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(0,0,0,.3)}
+.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5);padding:13px 30px;border-radius:50px;font-weight:600;text-decoration:none;font-size:.95rem;transition:all .3s;display:inline-flex;align-items:center;gap:7px}
+.btn-ghost:hover{background:rgba(255,255,255,.15);border-color:#fff}
+.hero-stats{display:flex;gap:3rem;justify-content:center;flex-wrap:wrap}
+.hstat{color:#fff;text-align:center}
+.hstat .n{font-size:2.4rem;font-weight:900;display:block;line-height:1}
+.hstat .l{font-size:.82rem;opacity:.8;margin-top:.25rem}
+
+/* SECTION BASE */
+section{padding:5.5rem 2rem}
+.container{max-width:1200px;margin:0 auto}
+.sec-label{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin-bottom:.75rem}
+.sec-title{font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;color:var(--text);margin-bottom:1rem;line-height:1.2}
+.sec-sub{font-size:1.05rem;color:var(--text2);max-width:680px;margin:0 auto;line-height:1.75}
+.sec-header{text-align:center;margin-bottom:3.5rem}
+
+/* VISION */
+#vision{background:var(--surface)}
+.vision-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+@media(max-width:800px){.vision-grid{grid-template-columns:1fr}}
+.vision-text h3{font-size:1.25rem;font-weight:700;color:var(--text);margin-bottom:.75rem}
+.vision-quote{background:var(--blue2);border-left:4px solid var(--blue);border-radius:0 12px 12px 0;padding:1.25rem 1.5rem;margin-bottom:1.5rem;font-style:italic;color:var(--text2);line-height:1.7;font-size:.97rem}
+.vision-text p{color:var(--text2);line-height:1.8;font-size:.97rem;margin-bottom:1rem}
+.pillars{display:flex;flex-direction:column;gap:1rem}
+.pillar{background:var(--surface2);border:1px solid var(--border);border-radius:14px;padding:1.25rem;display:flex;gap:1rem;align-items:flex-start;transition:all .25s;cursor:default}
+.pillar:hover{transform:translateX(4px);border-color:var(--blue)}
+.pillar .pi{font-size:1.8rem;flex-shrink:0;line-height:1}
+.pillar h4{font-weight:700;font-size:.95rem;color:var(--text);margin-bottom:.25rem}
+.pillar p{font-size:.83rem;color:var(--text2);line-height:1.55}
+
+/* USE CASES */
+#usecases{background:var(--bg)}
+.dept-tabs{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin-bottom:2.5rem}
+.dtab{padding:9px 18px;border-radius:50px;cursor:pointer;font-weight:600;font-size:.88rem;border:2px solid var(--border);background:var(--surface);color:var(--text2);transition:all .25s;display:flex;align-items:center;gap:6px}
+.dtab:hover{border-color:var(--blue);color:var(--blue)}
+.dtab.active{color:#fff;border-color:transparent}
+.uc-grid{display:none;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:1.5rem}
+.uc-grid.active{display:grid}
+.uc-card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:1.5rem;cursor:pointer;transition:all .3s;position:relative;overflow:hidden}
+.uc-card:hover{transform:translateY(-5px);box-shadow:0 16px 48px var(--shadow)}
+.uc-card::before{content:'';position:absolute;top:0;left:0;right:0;height:5px;border-radius:18px 18px 0 0}
+.uc-num{position:absolute;top:1rem;right:1rem;font-size:.75rem;font-weight:700;color:var(--text2);opacity:.5}
+.uc-icon{font-size:2.4rem;margin-bottom:.85rem;display:block}
+.uc-card h3{font-size:.97rem;font-weight:700;color:var(--text);margin-bottom:.5rem;line-height:1.4}
+.uc-card p{font-size:.83rem;color:var(--text2);line-height:1.6;margin-bottom:1rem}
+.uc-badges{display:flex;flex-wrap:wrap;gap:.4rem}
+.ms-badge{background:#0078d4;color:#fff;padding:3px 9px;border-radius:50px;font-size:.68rem;font-weight:600}
+.sav-badge{background:var(--surface2);color:var(--green);border:1px solid currentColor;padding:3px 9px;border-radius:50px;font-size:.68rem;font-weight:700}
+.click-hint{position:absolute;bottom:1rem;right:1rem;font-size:.72rem;color:var(--text2);opacity:0;transition:opacity .2s;display:flex;align-items:center;gap:3px}
+.uc-card:hover .click-hint{opacity:1}
+
+/* BENCHMARKS */
+#benchmarks{background:var(--surface)}
+.cs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:2rem}
+.cs-card{background:var(--bg);border:1px solid var(--border);border-radius:22px;overflow:hidden;cursor:pointer;transition:all .3s}
+.cs-card:hover{transform:translateY(-6px);box-shadow:0 20px 60px var(--shadow)}
+.cs-hdr{padding:2rem;color:#fff;position:relative}
+.cs-flag{font-size:2.8rem;display:block;margin-bottom:.85rem}
+.cs-hdr h3{font-size:1.35rem;font-weight:800;margin-bottom:.2rem}
+.cs-hdr .ctry{font-size:.85rem;opacity:.85}
+.cs-body{padding:2rem}
+.cs-body p{color:var(--text2);line-height:1.75;font-size:.93rem;margin-bottom:1.5rem}
+.cs-stats{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
+.cs-stat{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1rem;text-align:center}
+.cs-stat .n{font-size:1.5rem;font-weight:800;display:block;color:var(--blue);line-height:1}
+.cs-stat .l{font-size:.73rem;color:var(--text2);margin-top:.3rem}
+.cs-tech{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--border)}
+.cs-tech p{font-size:.8rem;color:var(--text2);font-weight:600;margin-bottom:.5rem}
+.cs-tech-pills{display:flex;flex-wrap:wrap;gap:.4rem}
+.cs-tp{background:var(--blue2);color:var(--blue);padding:3px 9px;border-radius:50px;font-size:.7rem;font-weight:600}
+
+/* SAVINGS */
+#savings{background:var(--bg)}
+.sav-hero{background:linear-gradient(135deg,#0052cc,#004d26);border-radius:24px;padding:3rem;text-align:center;margin-bottom:3rem;color:#fff}
+.sav-hero .big{font-size:3.5rem;font-weight:900;display:block;line-height:1}
+.sav-hero .sub{font-size:1.1rem;opacity:.9;margin-top:.5rem}
+.sav-hero .note{font-size:.85rem;opacity:.7;margin-top:.5rem}
+.sav-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.5rem}
+.sav-item{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:1.5rem}
+.sav-item h4{font-weight:700;font-size:.97rem;color:var(--text);margin-bottom:.4rem;display:flex;align-items:center;gap:.5rem}
+.sav-amt{font-size:1.4rem;font-weight:800;color:var(--green);margin-bottom:.4rem}
+.sav-bar-bg{height:8px;background:var(--surface2);border-radius:4px;margin:.75rem 0;overflow:hidden}
+.sav-bar{height:100%;border-radius:4px;background:linear-gradient(90deg,#0052cc,#059669);width:0;transition:width 1.5s ease}
+.sav-item p{font-size:.82rem;color:var(--text2);line-height:1.6}
+
+/* TECHNOLOGY */
+#technology{background:var(--surface)}
+.ms-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:1.25rem}
+.ms-card{background:var(--bg);border:1px solid var(--border);border-radius:18px;padding:1.5rem 1rem;text-align:center;cursor:pointer;transition:all .3s}
+.ms-card:hover{transform:translateY(-5px);box-shadow:0 10px 36px var(--shadow);border-color:#0078d4}
+.ms-card .mi{font-size:2.6rem;display:block;margin-bottom:.75rem}
+.ms-card h4{font-size:.88rem;font-weight:700;color:var(--text);margin-bottom:.3rem}
+.ms-card p{font-size:.75rem;color:var(--text2)}
+
+/* ROADMAP */
+#roadmap{background:var(--bg)}
+.rm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;position:relative}
+@media(max-width:768px){.rm-grid{grid-template-columns:1fr}}
+.rm-connector{position:absolute;top:54px;left:calc(33.33% - 30px);right:calc(33.33% - 30px);height:3px;background:linear-gradient(90deg,#0052cc,#059669);z-index:0}
+@media(max-width:768px){.rm-connector{display:none}}
+.rm-card{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:2rem;text-align:center;position:relative;z-index:1}
+.rm-num{width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-weight:900;color:#fff;margin:0 auto 1.25rem}
+.rm-card h3{font-size:1.05rem;font-weight:700;color:var(--text);margin-bottom:.3rem}
+.rm-period{font-size:.8rem;font-weight:600;color:var(--blue);margin-bottom:1rem}
+.rm-card ul{list-style:none;text-align:left}
+.rm-card ul li{font-size:.83rem;color:var(--text2);padding:5px 0;display:flex;align-items:flex-start;gap:6px;border-bottom:1px solid var(--border)}
+.rm-card ul li:last-child{border-bottom:none}
+.rm-card ul li::before{content:'✓';color:var(--green);font-weight:700;flex-shrink:0;margin-top:1px}
+
+/* MODAL */
+.modal-ov{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:3000;display:flex;align-items:center;justify-content:center;padding:1.5rem;opacity:0;visibility:hidden;transition:all .3s;backdrop-filter:blur(5px)}
+.modal-ov.open{opacity:1;visibility:visible}
+.modal{background:var(--surface);border-radius:24px;padding:2.5rem;max-width:680px;width:100%;max-height:88vh;overflow-y:auto;transform:scale(.92);transition:transform .3s;position:relative}
+.modal-ov.open .modal{transform:scale(1)}
+.mcls{position:absolute;top:1.25rem;right:1.25rem;background:var(--surface2);border:none;border-radius:50%;width:36px;height:36px;cursor:pointer;font-size:1rem;color:var(--text2);display:flex;align-items:center;justify-content:center;transition:all .2s}
+.mcls:hover{background:#ef4444;color:#fff}
+.m-icon{font-size:3rem;display:block;margin-bottom:.75rem}
+.modal h2{font-size:1.4rem;font-weight:800;color:var(--text);margin-bottom:.4rem;padding-right:2.5rem}
+.m-dept{display:inline-block;padding:3px 12px;border-radius:50px;font-size:.72rem;font-weight:700;color:#fff;margin-bottom:1.5rem}
+.m-sec{margin-bottom:1.25rem}
+.m-sec h4{font-size:.72rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--blue);margin-bottom:.5rem}
+.m-sec p{color:var(--text2);line-height:1.75;font-size:.93rem}
+.m-benefits{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.m-benefit{background:var(--surface2);border-radius:8px;padding:.6rem .75rem;font-size:.82rem;color:var(--text);display:flex;align-items:flex-start;gap:5px}
+.m-benefit::before{content:'✓';color:var(--green);font-weight:700;flex-shrink:0}
+.m-meta{display:flex;gap:1rem;margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid var(--border);flex-wrap:wrap}
+.m-mi{flex:1;min-width:100px;background:var(--surface2);border-radius:12px;padding:1rem;text-align:center}
+.m-mi .mv{font-size:1.05rem;font-weight:800;color:var(--blue);display:block}
+.m-mi .ml{font-size:.72rem;color:var(--text2)}
+
+/* FOOTER */
+footer{background:#050c1a;color:#fff;padding:4rem 2rem 2rem}
+.ft-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+@media(max-width:768px){.ft-grid{grid-template-columns:1fr}}
+.ft-brand h3{font-size:1.1rem;font-weight:700;color:#60a5fa;margin-bottom:.85rem}
+.ft-brand p{color:rgba(255,255,255,.55);font-size:.88rem;line-height:1.7}
+.ft-col h4{font-size:.72rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:1rem}
+.ft-col ul{list-style:none}
+.ft-col ul li{margin-bottom:.4rem}
+.ft-col ul li a{color:rgba(255,255,255,.65);text-decoration:none;font-size:.88rem;transition:color .2s}
+.ft-col ul li a:hover{color:#60a5fa}
+.ft-bottom{max-width:1200px;margin:0 auto;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:rgba(255,255,255,.45)}
+
+/* ANIMATIONS */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+.fade-in{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+
+/* TOOLTIP for ms-card */
+.ms-tooltip-ov{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:3000;display:flex;align-items:center;justify-content:center;padding:1.5rem;opacity:0;visibility:hidden;transition:all .25s;backdrop-filter:blur(4px)}
+.ms-tooltip-ov.open{opacity:1;visibility:visible}
+.ms-tooltip{background:var(--surface);border-radius:20px;padding:2rem;max-width:500px;width:100%;position:relative}
+.ms-tooltip h3{font-size:1.2rem;font-weight:800;color:var(--text);margin-bottom:.75rem}
+.ms-tooltip p{color:var(--text2);line-height:1.75;font-size:.93rem}
+.ms-tooltip .mcls2{position:absolute;top:1rem;right:1rem;background:var(--surface2);border:none;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:.9rem;color:var(--text2);display:flex;align-items:center;justify-content:center}
+.ms-tooltip .mcls2:hover{background:#ef4444;color:#fff}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="#" class="nav-brand"><span class="logo-icon">💧</span>Air Selangor <span class="bcg-pill">BCG AI 2026</span></a>
+  <ul class="nav-links">
+    <li><a href="#vision">Vision</a></li>
+    <li><a href="#usecases">Use Cases</a></li>
+    <li><a href="#benchmarks">Benchmarks</a></li>
+    <li><a href="#savings">Savings</a></li>
+    <li><a href="#technology">Technology</a></li>
+    <li><a href="#roadmap">Roadmap</a></li>
+  </ul>
+  <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">🌙 Dark Mode</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-content">
+    <div class="hero-badge">🌟 BCG Confidential Strategy Report &nbsp;|&nbsp; May 2026</div>
+    <h1>Powering <span class="gold">Intelligent Water</span><br>for Selangor's Future</h1>
+    <p>A comprehensive AI transformation roadmap for Air Selangor — harnessing Microsoft's cutting-edge technologies to deliver smarter, more efficient, and sustainable water services for 8.6 million people across Selangor, KL, and Putrajaya.</p>
+    <div class="hero-btns">
+      <a href="#usecases" class="btn-w">🚀 Explore 30 AI Use Cases</a>
+      <a href="#savings" class="btn-ghost">💰 View Savings Estimates</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat"><span class="n">30</span><span class="l">AI Use Cases</span></div>
+      <div class="hstat"><span class="n">RM 235M</span><span class="l">Potential Annual Savings</span></div>
+      <div class="hstat"><span class="n">6</span><span class="l">Departments</span></div>
+      <div class="hstat"><span class="n">8.6M</span><span class="l">Consumers Impacted</span></div>
+    </div>
+  </div>
+  <div class="hero-waves">
+    <svg viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path fill="rgba(255,255,255,0.12)" d="M0,60 C360,120 1080,0 1440,60 L1440,120 L0,120 Z"/>
+    </svg>
+    <svg viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path fill="rgba(255,255,255,0.07)" d="M0,40 C480,100 960,10 1440,60 L1440,120 L0,120 Z"/>
+    </svg>
+  </div>
+</section>
+
+<!-- VISION -->
+<section id="vision">
+  <div class="container">
+    <div class="sec-header fade-in">
+      <span class="sec-label">Strategic Alignment</span>
+      <h2 class="sec-title">Aligned to Air Selangor's Vision & Objectives</h2>
+      <p class="sec-sub">Every AI use case is anchored to Air Selangor's core mission of delivering world-class water services sustainably and reliably.</p>
+    </div>
+    <div class="vision-grid fade-in">
+      <div class="vision-text">
+        <h3>🎯 Air Selangor's Vision</h3>
+        <div class="vision-quote">"To be a world-class water services provider delivering quality, reliable, and sustainable water services to all consumers."</div>
+        <p>Air Selangor (Pengurusan Air Selangor Sdn Bhd) serves over 8.6 million consumers across Selangor, Kuala Lumpur, and Putrajaya — managing 4,400+ km of water mains, 6 river intakes, 32 water treatment plants, and treating over 5 billion litres of water daily.</p>
+        <p>BCG's AI transformation strategy accelerates Air Selangor's digital journey, targeting measurable improvements in Non-Revenue Water (NRW) reduction, operational efficiency, customer experience, and workforce productivity — all powered by Microsoft's enterprise AI platform.</p>
+        <h3 style="margin-top:1.5rem">📋 Key Strategic Objectives</h3>
+        <p>Reduce NRW from ~30% toward the 20% target &bull; Ensure 100% water quality regulatory compliance &bull; Achieve operational cost savings of 15-20% &bull; Deliver world-class customer experience (NPS &gt; 70) &bull; Build a future-ready, AI-empowered workforce.</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar"><span class="pi">⚡</span><div><h4>Pillar 1 — Operational Excellence</h4><p>AI-driven optimization of water treatment, distribution, and NRW reduction through real-time data analytics, IoT sensors, and predictive capabilities across Air Selangor's entire network.</p></div></div>
+        <div class="pillar"><span class="pi">🔮</span><div><h4>Pillar 2 — Predictive Intelligence</h4><p>Predictive maintenance, asset health monitoring, and demand forecasting to prevent failures before they occur and optimize resource allocation across 80,000+ assets.</p></div></div>
+        <div class="pillar"><span class="pi">🤝</span><div><h4>Pillar 3 — Customer Centricity</h4><p>AI-powered customer service, hyper-personalized communications, and self-service digital platforms delivering seamless, 24/7 water service experiences for 8.6 million consumers.</p></div></div>
+        <div class="pillar"><span class="pi">🌱</span><div><h4>Pillar 4 — Sustainable Innovation</h4><p>Environmental monitoring, energy optimization, carbon reduction, and ESG-aligned reporting powered by AI — supporting Air Selangor's long-term sustainability and Net Zero commitments.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section id="usecases">
+  <div class="container">
+    <div class="sec-header fade-in">
+      <span class="sec-label">AI Use Cases</span>
+      <h2 class="sec-title">30 AI Use Cases Across 6 Departments</h2>
+      <p class="sec-sub">Select a department below. Click any use case card to explore the problem, Microsoft solution, expected benefits, and ROI estimates.</p>
+    </div>
+    <div class="dept-tabs fade-in" id="deptTabs"></div>
+    <div id="ucGrids"></div>
+  </div>
+</section>
+
+<!-- BENCHMARKS -->
+<section id="benchmarks">
+  <div class="container">
+    <div class="sec-header fade-in">
+      <span class="sec-label">Global Benchmarks</span>
+      <h2 class="sec-title">3 Water Utilities Leading AI Transformation</h2>
+      <p class="sec-sub">Learn from global leaders who have successfully used AI and Microsoft technologies to transform their water services — delivering the blueprint for Air Selangor's journey.</p>
+    </div>
+    <div class="cs-grid fade-in">
+
+      <div class="cs-card">
+        <div class="cs-hdr" style="background:linear-gradient(135deg,#1e3a8a,#3b82f6)">
+          <span class="cs-flag">🇬🇧</span>
+          <h3>Thames Water</h3>
+          <div class="ctry">United Kingdom &bull; 15 million customers</div>
+        </div>
+        <div class="cs-body">
+          <p>Thames Water deployed AI-powered acoustic leak detection sensors across 32,000 km of pipes, combined with Azure IoT Hub and Azure Machine Learning models. The system detects pipe bursts and micro-leaks in real-time, automatically dispatching repair crews and adjusting network pressure to minimize water loss. Smart pressure management AI reduced burst frequency by 30%.</p>
+          <div class="cs-stats">
+            <div class="cs-stat"><span class="n">26%</span><span class="l">NRW Reduction</span></div>
+            <div class="cs-stat"><span class="n">£180M</span><span class="l">Annual Savings</span></div>
+            <div class="cs-stat"><span class="n">40%</span><span class="l">Faster Leak Detection</span></div>
+            <div class="cs-stat"><span class="n">2.3B ℓ</span><span class="l">Water Saved Annually</span></div>
+          </div>
+          <div class="cs-tech">
+            <p>Microsoft Technologies Used:</p>
+            <div class="cs-tech-pills">
+              <span class="cs-tp">Azure IoT Hub</span>
+              <span class="cs-tp">Azure ML</span>
+              <span class="cs-tp">Azure Digital Twins</span>
+              <span class="cs-tp">Power BI</span>
+              <span class="cs-tp">Azure Maps</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-card">
+        <div class="cs-hdr" style="background:linear-gradient(135deg,#064e3b,#10b981)">
+          <span class="cs-flag">🇸🇬</span>
+          <h3>PUB Singapore</h3>
+          <div class="ctry">Singapore &bull; 5.9 million customers</div>
+        </div>
+        <div class="cs-body">
+          <p>Singapore's PUB implemented a city-wide Smart Water Grid with AI-powered SCADA, digital twins for the entire water network, and predictive water quality monitoring across 5,000+ sensor nodes. AI models predict water demand at 15-minute intervals, enabling real-time pump optimization. PUB achieved the world's lowest NRW rate at 5%, setting the global benchmark for intelligent water management.</p>
+          <div class="cs-stats">
+            <div class="cs-stat"><span class="n">5%</span><span class="l">NRW (World's Best)</span></div>
+            <div class="cs-stat"><span class="n">SGD 200M</span><span class="l">Annual Efficiency Gains</span></div>
+            <div class="cs-stat"><span class="n">99.9%</span><span class="l">Water Quality Compliance</span></div>
+            <div class="cs-stat"><span class="n">30%</span><span class="l">Energy Reduction</span></div>
+          </div>
+          <div class="cs-tech">
+            <p>Microsoft Technologies Used:</p>
+            <div class="cs-tech-pills">
+              <span class="cs-tp">Azure Digital Twins</span>
+              <span class="cs-tp">Azure IoT Hub</span>
+              <span class="cs-tp">Azure Stream Analytics</span>
+              <span class="cs-tp">Azure ML</span>
+              <span class="cs-tp">Power BI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-card">
+        <div class="cs-hdr" style="background:linear-gradient(135deg,#7c2d12,#f97316)">
+          <span class="cs-flag">🇺🇸</span>
+          <h3>American Water Works</h3>
+          <div class="ctry">USA &bull; 14+ million customers</div>
+        </div>
+        <div class="cs-body">
+          <p>American Water deployed AI-powered predictive maintenance across 500+ treatment facilities and pump stations, using Azure Digital Twins and IoT sensors to monitor 80,000+ assets. Machine learning models predict equipment failures 2-4 weeks in advance, enabling planned interventions before breakdowns. AI-driven route optimization for field technicians improved first-time fix rates by 28%.</p>
+          <div class="cs-stats">
+            <div class="cs-stat"><span class="n">$85M</span><span class="l">Annual Savings</span></div>
+            <div class="cs-stat"><span class="n">35%</span><span class="l">Maintenance Cost Reduction</span></div>
+            <div class="cs-stat"><span class="n">28 days</span><span class="l">Failure Prediction Lead Time</span></div>
+            <div class="cs-stat"><span class="n">99.6%</span><span class="l">System Uptime</span></div>
+          </div>
+          <div class="cs-tech">
+            <p>Microsoft Technologies Used:</p>
+            <div class="cs-tech-pills">
+              <span class="cs-tp">Azure Digital Twins</span>
+              <span class="cs-tp">Azure IoT Hub</span>
+              <span class="cs-tp">Azure ML</span>
+              <span class="cs-tp">Dynamics 365 Field Service</span>
+              <span class="cs-tp">Power BI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SAVINGS -->
+<section id="savings">
+  <div class="container">
+    <div class="sec-header fade-in">
+      <span class="sec-label">Financial Impact</span>
+      <h2 class="sec-title">Estimated Annual Savings for Air Selangor</h2>
+      <p class="sec-sub">Conservative-to-optimistic estimates based on global utility benchmarks and Air Selangor's operational profile. Full benefits realized by Year 3 of implementation.</p>
+    </div>
+    <div class="sav-hero fade-in">
+      <span class="big">RM 150M – 235M</span>
+      <div class="sub">Estimated Total Annual Savings by Year 3 of AI Implementation</div>
+      <div class="note">Based on 5–8% of Air Selangor's estimated RM 3B annual operational expenditure &bull; Validated against global water utility benchmarks</div>
+    </div>
+    <div class="sav-grid fade-in" id="savGrid"></div>
+  </div>
+</section>
+
+<!-- TECHNOLOGY -->
+<section id="technology">
+  <div class="container">
+    <div class="sec-header fade-in">
+      <span class="sec-label">Technology Foundation</span>
+      <h2 class="sec-title">Microsoft AI Solutions Powering Air Selangor</h2>
+      <p class="sec-sub">Click each solution card to learn how it enables Air Selangor's AI transformation across operations, customer service, and enterprise functions.</p>
+    </div>
+    <div class="ms-grid fade-in" id="msGrid"></div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap">
+  <div class="container">
+    <div class="sec-header fade-in">
+      <span class="sec-label">Implementation Roadmap</span>
+      <h2 class="sec-title">3-Phase AI Transformation Journey</h2>
+      <p class="sec-sub">A structured, de-risked approach to deploying AI across Air Selangor — delivering quick wins in Phase 1 while building toward full transformation.</p>
+    </div>
+    <div class="rm-grid fade-in">
+      <div class="rm-connector"></div>
+      <div class="rm-card">
+        <div class="rm-num" style="background:linear-gradient(135deg,#0052cc,#003d99)">1</div>
+        <h3>Foundation & Quick Wins</h3>
+        <div class="rm-period">📅 Months 1–12</div>
+        <ul>
+          <li>Deploy Azure IoT Hub & sensor infrastructure</li>
+          <li>Launch M365 Copilot for 500 staff</li>
+          <li>AI customer service chatbot (24/7)</li>
+          <li>Power BI real-time dashboards</li>
+          <li>Automated invoice & PO processing</li>
+          <li>Water quality AI monitoring (pilot)</li>
+          <li>NRW detection pilot in 2 zones</li>
+          <li>Predictive maintenance pilot (2 stations)</li>
+        </ul>
+      </div>
+      <div class="rm-card">
+        <div class="rm-num" style="background:linear-gradient(135deg,#059669,#047857)">2</div>
+        <h3>Scale & Optimize</h3>
+        <div class="rm-period">📅 Months 13–24</div>
+        <ul>
+          <li>Azure Digital Twins full network rollout</li>
+          <li>Predictive maintenance all facilities</li>
+          <li>AI demand forecasting & optimization</li>
+          <li>NRW AI deployed across full network</li>
+          <li>Smart procurement AI platform</li>
+          <li>AI HR analytics & workforce planning</li>
+          <li>Customer analytics & personalization</li>
+          <li>Revenue assurance AI deployment</li>
+        </ul>
+      </div>
+      <div class="rm-card">
+        <div class="rm-num" style="background:linear-gradient(135deg,#7c3aed,#5b21b6)">3</div>
+        <h3>Innovate & Transform</h3>
+        <div class="rm-period">📅 Months 25–36</div>
+        <ul>
+          <li>Autonomous water quality management</li>
+          <li>AI-driven capital investment planning</li>
+          <li>Advanced digital twin simulations</li>
+          <li>Generative AI for engineering design</li>
+          <li>Climate-resilient AI flood modelling</li>
+          <li>Full revenue assurance AI platform</li>
+          <li>AI-powered ESG reporting automation</li>
+          <li>RM 150–235M annual savings achieved</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-grid">
+    <div class="ft-brand">
+      <h3>💧 Air Selangor AI Transformation Strategy 2026</h3>
+      <p>A BCG strategy document prepared for Pengurusan Air Selangor Sdn Bhd. This report outlines a comprehensive AI transformation roadmap leveraging Microsoft's enterprise AI platform to deliver operational excellence, customer centricity, and world-class water services for 8.6 million Malaysians.</p>
+    </div>
+    <div class="ft-col">
+      <h4>Strategy</h4>
+      <ul>
+        <li><a href="#vision">Vision & Objectives</a></li>
+        <li><a href="#usecases">30 AI Use Cases</a></li>
+        <li><a href="#roadmap">Implementation Roadmap</a></li>
+        <li><a href="#technology">Technology Stack</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Analysis</h4>
+      <ul>
+        <li><a href="#benchmarks">Global Benchmarks</a></li>
+        <li><a href="#savings">Savings Estimates</a></li>
+        <li><a href="#usecases">Department View</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Partners</h4>
+      <ul>
+        <li><a href="#">BCG (Boston Consulting Group)</a></li>
+        <li><a href="#">Microsoft Malaysia</a></li>
+        <li><a href="#">Air Selangor</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <div>© 2026 BCG &amp; Air Selangor AI Transformation Strategy. Confidential &amp; Proprietary.</div>
+    <div>Powered by Microsoft Azure AI ☁️</div>
+  </div>
+</footer>
+
+<!-- USE CASE MODAL -->
+<div class="modal-ov" id="ucModal" onclick="closeUCModal(event)">
+  <div class="modal">
+    <button class="mcls" onclick="closeUCModalBtn()">✕</button>
+    <span class="m-icon" id="m-icon"></span>
+    <h2 id="m-title"></h2>
+    <span class="m-dept" id="m-dept"></span>
+    <div class="m-sec"><h4>🎯 Problem Statement</h4><p id="m-problem"></p></div>
+    <div class="m-sec"><h4>💡 AI Solution Approach</h4><p id="m-solution"></p></div>
+    <div class="m-sec"><h4>🔵 Microsoft Technologies</h4><p id="m-ms"></p></div>
+    <div class="m-sec"><h4>✅ Expected Benefits</h4><div class="m-benefits" id="m-benefits"></div></div>
+    <div class="m-meta">
+      <div class="m-mi"><span class="mv" id="m-sav"></span><span class="ml">Annual Savings</span></div>
+      <div class="m-mi"><span class="mv" id="m-time"></span><span class="ml">Implementation</span></div>
+      <div class="m-mi"><span class="mv" id="m-roi"></span><span class="ml">Expected ROI</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- MS TOOLTIP MODAL -->
+<div class="ms-tooltip-ov" id="msModal" onclick="closeMSModal(event)">
+  <div class="ms-tooltip">
+    <button class="mcls2" onclick="closeMSModalBtn()">✕</button>
+    <span style="font-size:2.5rem;display:block;margin-bottom:.75rem" id="ms-icon"></span>
+    <h3 id="ms-title"></h3>
+    <p id="ms-desc"></p>
+  </div>
+</div>
+
+<script>
+// ── THEME ──────────────────────────────────────────────────────────────────
+let dark = false;
+function toggleTheme(){
+  dark = !dark;
+  document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+  document.getElementById('themeBtn').textContent = dark ? '☀️ Light Mode' : '🌙 Dark Mode';
+}
+
+// ── PARTICLES ──────────────────────────────────────────────────────────────
+(function(){
+  const c = document.getElementById('particles');
+  for(let i=0;i<18;i++){
+    const p = document.createElement('div');
+    p.className = 'particle';
+    const sz = Math.random()*18+6;
+    p.style.cssText = `width:${sz}px;height:${sz}px;left:${Math.random()*100}%;
+      animation-duration:${Math.random()*15+8}s;animation-delay:${Math.random()*10}s`;
+    c.appendChild(p);
+  }
+})();
+
+// ── SCROLL ANIMATIONS ──────────────────────────────────────────────────────
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('visible'); }});
+},{threshold:.12});
+document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+
+// ── DATA ───────────────────────────────────────────────────────────────────
+const depts = [
+  {key:'finance',   label:'Finance',         icon:'💰', color:'#7C3AED'},
+  {key:'procurement',label:'Procurement',    icon:'🛒', color:'#EA580C'},
+  {key:'operations', label:'Operations',     icon:'⚙️', color:'#0369A1'},
+  {key:'maintenance',label:'Maintenance',    icon:'🔧', color:'#16A34A'},
+  {key:'cservice',   label:'Customer Service',icon:'👥',color:'#DB2777'},
+  {key:'hr',         label:'HR & Workforce', icon:'🎯', color:'#0D9488'},
+];
+
+const useCases = {
+finance:[
+  {icon:'📈',title:'AI Financial Forecasting & Budget Optimization',brief:'Machine-learning forecasting replaces manual spreadsheet budgeting with 15% more accurate revenue and expenditure projections.',ms:'Azure ML + Power BI + M365 Copilot',
+   problem:'Air Selangor\'s finance team spends weeks on manual budgeting using disparate spreadsheets, resulting in forecast errors of 10–15%, delayed insights, and reactive financial management. Multi-year capex planning for treatment infrastructure requires far more sophisticated scenario modelling than current tools allow.',
+   solution:'Azure Machine Learning builds revenue forecasting models trained on billing history, consumption patterns, and economic indicators. Power BI delivers real-time financial dashboards with drill-down to cost centre level. Microsoft 365 Copilot automates narrative report generation and scenario analysis — enabling any finance manager to model budget scenarios in natural language.',
+   msfull:'Azure Machine Learning, Power BI Premium, Microsoft 365 Copilot, Azure Synapse Analytics, Microsoft Fabric',
+   benefits:['30% reduction in budget cycle time','15% improvement in forecast accuracy','Real-time P&L visibility','Automated variance analysis','AI-powered scenario modelling','Self-service financial analytics'],
+   savings:'RM 5–8M/yr',timeline:'6–9 months',roi:'250%'},
+  {icon:'🧾',title:'Intelligent Accounts Payable/Receivable Automation',brief:'AI-powered invoice extraction and 3-way matching eliminates manual data entry across thousands of supplier and customer transactions.',ms:'Azure AI Doc Intelligence + Power Automate + D365',
+   problem:'Air Selangor processes thousands of supplier invoices and customer payments monthly. Manual processing causes 3–5 day delays, 2–3% error rates, and significant staff hours on data entry. Reconciliation backlogs and late payment disputes affect cash flow management and supplier relationships.',
+   solution:'Azure AI Document Intelligence extracts invoice data with 99%+ accuracy. Power Automate orchestrates 3-way matching (PO/GRN/Invoice), exception routing, and payment approvals. Dynamics 365 Finance manages end-to-end AR/AP with AI-driven collection prioritization and automated dunning letters.',
+   msfull:'Azure AI Document Intelligence, Power Automate, Dynamics 365 Finance, Azure Logic Apps, Power BI',
+   benefits:['70% reduction in invoice processing time','40% AP/AR cost reduction','99.5% data extraction accuracy','Same-day payment matching','Automated dispute resolution','Improved cash flow forecasting'],
+   savings:'RM 3–6M/yr',timeline:'4–6 months',roi:'320%'},
+  {icon:'🔍',title:'AI Fraud Detection & Financial Anomaly Detection',brief:'ML models detect fraudulent transactions, billing anomalies, and internal fraud in real-time across all financial systems.',ms:'Azure ML + Microsoft Sentinel + Power BI',
+   problem:'Financial fraud — including meter tampering, unauthorized connections, and billing manipulation — costs Air Selangor an estimated RM 20–30M annually. Rule-based detection systems miss sophisticated fraud patterns and generate excessive false positives, leading to investigation fatigue and missed recovery opportunities.',
+   solution:'Azure Machine Learning anomaly detection models are trained on transaction history, consumption patterns, and billing records. Microsoft Sentinel provides real-time alerting and automated investigation workflows. Power BI fraud dashboards give investigators instant visibility into suspicious activities ranked by confidence score and potential value.',
+   msfull:'Azure Machine Learning, Microsoft Sentinel, Azure Stream Analytics, Power BI, Azure Data Factory',
+   benefits:['25% reduction in fraud-related losses','Real-time billing anomaly detection','80% reduction in false positives','Automated investigation workflows','Meter tampering detection','Regulatory compliance reporting'],
+   savings:'RM 8–12M/yr',timeline:'8–12 months',roi:'400%'},
+  {icon:'📊',title:'Real-time Financial Reporting & Executive Analytics',brief:'AI-powered financial analytics giving CFO and Board instant, accurate financial intelligence — monthly close in 1 day instead of 7.',ms:'Power BI Premium + Azure Synapse + M365 Copilot',
+   problem:'Monthly financial reporting takes 5–7 business days to complete, with inconsistent data from multiple disconnected source systems. Executive dashboards are static snapshots that don\'t support drill-down or real-time monitoring. Board presentations require extensive manual preparation.',
+   solution:'Azure Synapse Analytics creates a unified financial data platform as a single source of truth. Power BI Premium delivers real-time executive dashboards with natural language Q&A. Microsoft 365 Copilot automates monthly report narrative generation, while AI data quality checks ensure accuracy across all financial statements.',
+   msfull:'Power BI Premium, Azure Synapse Analytics, Microsoft Fabric, Microsoft 365 Copilot, Azure Data Factory',
+   benefits:['60% reduction in financial close time','7-day → 1-day monthly reporting','Natural language financial Q&A','Real-time KPI monitoring','Automated board pack generation','Regulatory submission automation'],
+   savings:'RM 2–4M/yr',timeline:'3–6 months',roi:'200%'},
+  {icon:'💸',title:'Revenue Assurance & Leakage Prevention',brief:'AI identifies unbilled consumption, tariff errors, and revenue leakage across 8.6 million accounts — recovering 3–5% lost revenue.',ms:'Azure ML + Power BI + Dynamics 365',
+   problem:'Revenue assurance teams manually review flagged accounts, missing millions in unbilled consumption. Smart meter data reveals discrepancies between water produced and billed that exceed physical NRW losses. Tariff errors and billing system gaps cause an estimated 3–5% revenue leakage annually.',
+   solution:'Azure Machine Learning analyzes consumption patterns across all accounts, detecting statistical anomalies indicating meter issues, illegal connections, or billing errors. Investigations are ranked by potential recovery value. Power BI dashboards prioritize the revenue assurance team\'s workload, while Dynamics 365 automates billing correction workflows.',
+   msfull:'Azure Machine Learning, Power BI, Dynamics 365, Azure IoT Hub, Power Automate',
+   benefits:['3–5% revenue recovery','Automated anomaly flagging','100% account coverage vs 5% manual','Prioritized investigation queue','Reduced billing correction time','Improved regulatory compliance'],
+   savings:'RM 10–20M/yr',timeline:'9–12 months',roi:'350%'},
+],
+procurement:[
+  {icon:'🏆',title:'Intelligent Vendor Evaluation & Scoring',brief:'AI replaces subjective vendor selection with data-driven scoring across quality, price, risk, ESG, and delivery performance.',ms:'Azure AI + Power BI + Copilot for Supply Chain',
+   problem:'Air Selangor evaluates hundreds of vendors annually for treatment chemicals, equipment, and services. The process is subjective, time-consuming, and lacks consistency. Critical chemical suppliers — whose reliability directly affects water quality compliance — are inadequately monitored for supply and quality risk.',
+   solution:'An AI vendor scoring platform built on Azure AI evaluates suppliers across 50+ criteria including financial stability, quality certifications, delivery performance, ESG ratings, and competitive pricing. Microsoft Copilot for Supply Chain monitors supplier risk signals continuously, automatically alerting procurement when risk scores deteriorate.',
+   msfull:'Azure AI, Power BI, Microsoft Copilot for Supply Chain, Azure Machine Learning, Dynamics 365 Supply Chain',
+   benefits:['10% improvement in supplier quality','8% cost reduction through better selection','Objective consistent scoring','Early supplier risk detection','ESG compliance tracking','80% faster RFP evaluation'],
+   savings:'RM 5–10M/yr',timeline:'6–9 months',roi:'280%'},
+  {icon:'📋',title:'AI Contract Intelligence & Risk Analysis',brief:'Generative AI reads, summarises, and flags risks in contracts in minutes — replacing days of manual legal review.',ms:'Azure OpenAI + AI Document Intelligence + M365 Copilot',
+   problem:'Air Selangor manages 1,000+ active contracts for construction, chemicals, equipment maintenance, and IT services. Legal and procurement teams spend significant time reviewing contracts, frequently missing risk clauses, unfavourable terms, or non-standard provisions. Contract renewal tracking is manual, causing costly lapses.',
+   solution:'Azure OpenAI Service (GPT-4) analyses contract documents, automatically extracts key terms, identifies high-risk clauses, compares against approved templates, and generates plain-language risk summaries. Microsoft 365 Copilot assists in contract drafting, while Power Automate tracks expiry dates and triggers renewal approval workflows.',
+   msfull:'Azure OpenAI Service, Azure AI Document Intelligence, Microsoft 365 Copilot, SharePoint, Power Automate',
+   benefits:['80% reduction in contract review time','Automated risk clause detection','Proactive renewal management','Reduced legal advisory costs','Standardised contract repository','Full audit trail compliance'],
+   savings:'RM 3–6M/yr',timeline:'4–6 months',roi:'300%'},
+  {icon:'📦',title:'Demand Forecasting for Materials & Chemicals',brief:'AI predicts chemical and spare-part needs 3–6 months ahead, eliminating costly stockouts and over-procurement.',ms:'Azure ML + Power BI + D365 Supply Chain',
+   problem:'Air Selangor uses significant quantities of treatment chemicals (chlorine, alum, lime, fluoride) and spare parts. Manual procurement planning based on historical averages leads to overstocking — tying up RM 50M+ in working capital — or critical stockouts that compromise water treatment quality and regulatory compliance.',
+   solution:'Azure Machine Learning models predict chemical consumption based on raw water quality, weather patterns, production volumes, and seasonal factors — 90 days in advance. Dynamics 365 Supply Chain integrates live pricing signals for optimal buying decisions. Automated reorder triggers prevent stockouts while minimising holding costs.',
+   msfull:'Azure Machine Learning, Dynamics 365 Supply Chain Management, Power BI, Azure IoT Hub, Power Automate',
+   benefits:['20% reduction in inventory holding costs','15% savings on chemical procurement','Zero critical stockouts','Optimised buying timing','Reduced chemical waste from expiry','Better supplier contract terms'],
+   savings:'RM 5–8M/yr',timeline:'9–12 months',roi:'220%'},
+  {icon:'🔄',title:'Automated Purchase Order Processing',brief:'End-to-end PO automation from requisition to approval to supplier notification — cutting processing time by 75%.',ms:'Power Automate + AI Document Intelligence + D365',
+   problem:'Air Selangor processes 10,000+ purchase orders annually, with a manual approval process averaging 3–5 days. Bottlenecks in approval chains, manual data entry errors, and lack of real-time visibility create procurement delays that impact maintenance operations and capital project timelines.',
+   solution:'Power Automate orchestrates the entire PO lifecycle — AI-powered requisition review, automated 3-way matching, smart approval routing by spend category and delegation of authority, and electronic supplier notification. Azure AI Document Intelligence extracts data from supplier quotes and delivery orders without manual input.',
+   msfull:'Power Automate, Azure AI Document Intelligence, Dynamics 365 Finance, Microsoft Teams, Power Apps',
+   benefits:['75% reduction in PO processing time','50% reduction in manual effort','Real-time PO status visibility','Automated exception handling','Full audit trail compliance','Reduced maverick spending'],
+   savings:'RM 2–4M/yr',timeline:'3–6 months',roi:'350%'},
+  {icon:'🛡️',title:'Supply Chain Risk Monitoring & Resilience',brief:'AI monitors global supply chain signals to predict and prevent disruptions — providing 30-day advance warning of critical supply risks.',ms:'Azure AI + Copilot for Supply Chain + D365',
+   problem:'Air Selangor\'s supply chain for critical treatment chemicals, pumps, and electrical equipment spans multiple countries. Geopolitical events and pandemics have exposed single-source dependencies. Disruption to chemical supply can affect water quality compliance within 48–72 hours, posing direct public health risk.',
+   solution:'Microsoft Copilot for Supply Chain combines external intelligence (news feeds, shipping data, supplier financials, geopolitical risk) with internal supply chain data to detect risk signals up to 30 days in advance. AI automatically recommends alternative suppliers and contingency stocking strategies, with automated procurement triggers for critical items.',
+   msfull:'Microsoft Copilot for Supply Chain, Azure AI, Power BI, Dynamics 365 Supply Chain, Azure Machine Learning',
+   benefits:['30% reduction in supply disruptions','30-day advance risk warnings','Alternative supplier identification','Automated contingency workflows','Critical stock optimisation','Regulatory compliance assurance'],
+   savings:'RM 3–6M/yr',timeline:'9–12 months',roi:'200%'},
+],
+operations:[
+  {icon:'💧',title:'Real-time Water Quality Monitoring & Prediction',brief:'AI monitors 200+ water quality parameters in real-time, predicting quality issues and auto-adjusting treatment before they reach consumers.',ms:'Azure IoT Hub + Stream Analytics + Azure AI',
+   problem:'Water quality monitoring partly relies on manual sampling with 24–48 hour laboratory turnaround. Sudden raw water quality changes — from pollution events or algal blooms — can compromise treatment effectiveness before operators are aware. Regulatory compliance requires real-time monitoring with instant alerting capabilities.',
+   solution:'IoT sensors across all water sources, treatment plants, and distribution points stream data via Azure IoT Hub. Azure Stream Analytics processes real-time telemetry while Azure Machine Learning predicts quality deviations and automatically adjusts treatment chemical dosing. AI alerts operators before non-compliant water can reach the distribution network.',
+   msfull:'Azure IoT Hub, Azure Stream Analytics, Azure Machine Learning, Power BI, Azure Maps, Power Automate',
+   benefits:['40% reduction in quality incidents','Real-time treatment chemical optimisation','Regulatory compliance assurance','Early contamination detection','Automated chemical dosing','Consumer confidence improvement'],
+   savings:'RM 15–25M/yr',timeline:'12–18 months',roi:'200%'},
+  {icon:'🔵',title:'Non-Revenue Water Reduction with AI',brief:'AI leak detection and pressure optimisation targets 5–10% NRW improvement — recovering RM 60–100M in annual revenue.',ms:'Azure IoT + Azure ML + Azure Digital Twins',
+   problem:'Air Selangor\'s NRW rate is approximately 30% — significantly above best practice of 10–15%. Every 1% NRW reduction represents RM 10–15M in recovered revenue. Traditional acoustic leak detection covers only a small fraction of the 4,400+ km network per year, making systematic NRW reduction extremely slow and expensive.',
+   solution:'Acoustic monitoring sensors and flow meters deployed across the distribution network connect to Azure IoT Hub. Azure Machine Learning analyses pressure signatures, flow imbalances, and acoustic data to identify leak locations with 85%+ accuracy. Azure Digital Twins model the entire network to prioritise intervention zones for maximum NRW impact per ringgit spent.',
+   msfull:'Azure IoT Hub, Azure Machine Learning, Azure Digital Twins, Azure Maps, Power BI, Power Automate',
+   benefits:['5–10% NRW reduction (RM 60–100M value)','Leak localisation within 50 metres','70% faster detection vs traditional','Prioritised repair scheduling','Pressure zone optimisation','Reduced burst pipe frequency'],
+   savings:'RM 60–100M/yr',timeline:'18–24 months',roi:'500%'},
+  {icon:'📡',title:'Smart Meter Analytics & Demand Prediction',brief:'AI transforms AMI smart meter data into 15-minute demand forecasts enabling proactive supply management and early leak detection.',ms:'Azure IoT + Azure ML + Power BI',
+   problem:'Air Selangor is deploying Advanced Metering Infrastructure (AMI) across its service area. However, the granular consumption data from smart meters is not yet being analytically exploited. Without AI, demand spikes catch operators off-guard, causing pressure imbalances, potential supply shortfalls, and reactive emergency interventions.',
+   solution:'Azure Machine Learning analyses AMI data across all customer segments to build consumption forecasting models at 15-minute granularity. Demand predictions integrate with SCADA systems to proactively adjust pumping schedules and reservoir levels. Power BI zone-by-zone analytics supports distribution planning and tariff design decisions.',
+   msfull:'Azure IoT Hub, Azure Machine Learning, Azure Stream Analytics, Power BI, Azure Synapse Analytics',
+   benefits:['15% distribution efficiency improvement','Predictive demand management','Meter-level leak detection','Tariff structure analytics support','Reduced emergency interventions','Better capital investment planning'],
+   savings:'RM 10–18M/yr',timeline:'9–15 months',roi:'280%'},
+  {icon:'⚡',title:'Water Distribution Network Optimisation',brief:'AI optimises pump scheduling and pressure zones every 15 minutes — cutting energy costs by 15–20% while maintaining service reliability.',ms:'Azure Digital Twins + Azure ML + Azure IoT',
+   problem:'Energy accounts for 30–40% of Air Selangor\'s operational costs, primarily from distribution pumping. Manual pump scheduling based on simplified rules fails to optimise for real-time TNB peak/off-peak tariffs, live reservoir levels, or dynamic demand patterns. Suboptimal pressure management accelerates pipe ageing and increases burst risk.',
+   solution:'Azure Digital Twins creates a dynamic hydraulic simulation of the entire distribution network. Azure Machine Learning runs optimisation every 15 minutes, scheduling pumps to minimise energy cost while maintaining pressure compliance. Real-time integration with TNB tariff signals ensures maximum off-peak pumping and minimum peak demand charges.',
+   msfull:'Azure Digital Twins, Azure Machine Learning, Azure IoT Hub, Power BI, SCADA integration via Azure',
+   benefits:['15–20% energy cost reduction','Optimal pressure management','Reduced pipe burst incidents','Automated pump scheduling','Peak tariff charge avoidance','Real-time network simulation'],
+   savings:'RM 20–35M/yr',timeline:'15–24 months',roi:'350%'},
+  {icon:'🌊',title:'Flood & Emergency Response Prediction',brief:'AI integrates meteorological and river-gauge data to predict flood threats 24–72 hours ahead, enabling proactive emergency response.',ms:'Azure ML + Azure Maps + Azure IoT + Power BI',
+   problem:'Flooding is the primary cause of water supply disruptions in Selangor, affecting river abstractions and critical infrastructure. Current response is entirely reactive — operators only activate emergency protocols when flooding is already occurring. Climate change is increasing the frequency and severity of extreme rainfall events.',
+   solution:'Azure Machine Learning integrates MMET meteorological forecasts, real-time river gauging, soil saturation data, and historical flood patterns to predict flood events 24–72 hours in advance. Azure Maps provides geospatial flood impact visualisation. Automated alerts pre-position response teams and trigger chemical stockpiling before disruption occurs.',
+   msfull:'Azure Machine Learning, Azure Maps, Azure IoT Hub, Power BI, Azure Communication Services, Power Automate',
+   benefits:['50% reduction in emergency response time','24–72 hour flood prediction window','Proactive infrastructure protection','Reduced supply disruption duration','Automated emergency notifications','Multi-language consumer alerts'],
+   savings:'RM 5–10M/yr',timeline:'12–18 months',roi:'250%'},
+],
+maintenance:[
+  {icon:'⚙️',title:'Predictive Maintenance for Pumps & Treatment Equipment',brief:'AI predicts pump failures 2–4 weeks in advance, eliminating costly breakdowns across 500+ facilities and saving 30% on maintenance costs.',ms:'Azure IoT + Azure ML + Dynamics 365 Field Service',
+   problem:'Air Selangor operates 500+ pumping stations and water treatment facilities. Pump failures cause supply disruptions, emergency repair costs 3–5× higher than planned maintenance, and potential regulatory non-compliance. Current maintenance follows fixed schedules, resulting in unnecessary interventions on healthy equipment while missing early failure signals.',
+   solution:'IoT vibration, temperature, and pressure sensors on critical pumps stream data to Azure IoT Hub. Azure Machine Learning detects degradation signatures 2–4 weeks before failure, automatically generating prioritised work orders in Dynamics 365 Field Service. Spare parts are pre-ordered before they are needed, eliminating emergency procurement premiums.',
+   msfull:'Azure IoT Hub, Azure Machine Learning, Dynamics 365 Field Service, Power BI, Azure Digital Twins',
+   benefits:['30% maintenance cost reduction','25% increase in equipment uptime','70% fewer unplanned breakdowns','Optimal maintenance scheduling','Extended equipment lifespan','Spare parts cost optimisation'],
+   savings:'RM 20–30M/yr',timeline:'12–18 months',roi:'400%'},
+  {icon:'🏭',title:'Asset Health Monitoring & Lifecycle Management',brief:'Real-time health scoring for 80,000+ assets enables risk-based maintenance and optimised capital expenditure planning.',ms:'Azure Digital Twins + Azure IoT + Power BI + D365',
+   problem:'Air Selangor manages 80,000+ physical assets worth billions of ringgit. Without unified asset health visibility, replacement decisions are suboptimal — replacing healthy assets too early (wasting capex) or allowing critical assets to run to failure (causing supply disruptions and emergency costs).',
+   solution:'Azure Digital Twins creates a virtual replica of every major asset with real-time health scoring from IoT sensor feeds. AI models predict remaining useful life, enabling risk-based maintenance prioritisation. Dynamics 365 Field Service maintains full asset history while Power BI provides an interactive "asset health map" across the entire service area.',
+   msfull:'Azure Digital Twins, Azure IoT Hub, Dynamics 365 Field Service, Power BI, Azure Machine Learning',
+   benefits:['20% extension in average asset lifecycle','15% reduction in capex through better planning','Risk-based asset prioritisation','Unified asset visibility','Regulatory compliance documentation','Improved capital investment ROI'],
+   savings:'RM 10–15M/yr',timeline:'15–24 months',roi:'250%'},
+  {icon:'📋',title:'Intelligent Work Order Management & Field Optimisation',brief:'AI optimises technician scheduling and routing — cutting travel time by 25% and improving field productivity by 40%.',ms:'Dynamics 365 Field Service + Azure AI + Power Automate',
+   problem:'Field maintenance teams handle 50,000+ work orders annually. Manual scheduling results in suboptimal routing, skills mismatches, and reactive same-day changes. Technicians spend 30–40% of their time on travel and administration. Paper-based job sheets mean no real-time visibility into job status or technician location.',
+   solution:'Dynamics 365 Field Service with AI scheduling automatically assigns work orders to the optimal technician based on proximity, skills certification, and current workload. Route optimisation cuts daily travel time by 25%. Mobile Field Service apps give technicians AI-assisted fault diagnosis, asset history, and step-by-step job guidance in the field.',
+   msfull:'Dynamics 365 Field Service, Azure AI, Power Automate, Microsoft Teams, Power Apps mobile',
+   benefits:['40% improvement in field productivity','25% reduction in travel time','Skills-based assignment accuracy','Real-time work order visibility','First-time fix rate improvement','Digital knowledge transfer to new staff'],
+   savings:'RM 8–12M/yr',timeline:'6–12 months',roi:'300%'},
+  {icon:'🔩',title:'Pipe Condition Assessment & Rehabilitation Planning',brief:'AI analyses pipe age, material, soil conditions, and failure history to prioritise rehabilitation — reducing bursts by 30%.',ms:'Azure ML + Azure Maps + Power BI',
+   problem:'Air Selangor\'s 4,400+ km pipe network has sections over 40 years old. Burst incidents averaging 80+ per month cause supply disruptions, road damage, property flooding, and emergency response costs. Without a systematic AI-driven condition assessment framework, rehabilitation budget allocation is reactive rather than risk-optimised.',
+   solution:'Azure Machine Learning integrates pipe age, material type, soil conditions, operating pressure, historic failure rates, and smart meter anomalies to assign condition scores to every pipe segment. Azure Maps visualises the risk landscape for intuitive planning. AI recommends optimal rehabilitation sequences maximising risk reduction within annual budget constraints.',
+   msfull:'Azure Machine Learning, Azure Maps, Power BI, Azure Synapse Analytics, GIS system integration',
+   benefits:['25% optimisation in rehabilitation spend','Risk-based prioritisation framework','30% reduction in burst incidents','Proactive vs reactive replacement','Reduced insurance risk','Minimised consumer disruption'],
+   savings:'RM 8–15M/yr',timeline:'12–18 months',roi:'280%'},
+  {icon:'🌐',title:'Digital Twin for Water Infrastructure',brief:'A real-time virtual model of Air Selangor\'s entire water network enabling simulation, optimisation, and strategic planning.',ms:'Azure Digital Twins + Azure IoT + Azure ML + Power BI',
+   problem:'Air Selangor lacks a holistic, real-time view of its water network as an integrated system. Engineers work with static GIS maps and separate SCADA systems that don\'t communicate, making network-wide optimisation impossible. Infrastructure change analysis requires costly physical surveys and weeks of manual modelling.',
+   solution:'Azure Digital Twins builds a dynamic 3D model of Air Selangor\'s entire water network, updated in real-time with IoT telemetry. Engineers simulate the impact of infrastructure changes, demand growth, and pipe failures before committing to costly physical interventions. The digital twin serves as the master planning tool for all network decisions.',
+   msfull:'Azure Digital Twins, Azure IoT Hub, Azure Machine Learning, Power BI, Azure Maps, Microsoft HoloLens (AR viewing)',
+   benefits:['15% operational efficiency improvement','Risk-free infrastructure simulation','Faster engineering decision-making','Unified network visibility','Better long-term capital planning','Training platform for engineers'],
+   savings:'RM 5–10M/yr',timeline:'18–24 months',roi:'220%'},
+],
+cservice:[
+  {icon:'🤖',title:'AI-powered Customer Service Chatbot',brief:'Multilingual AI assistant handles billing, outages, and account management 24/7 — reducing call centre costs by 40%.',ms:'Azure Bot Service + Azure OpenAI + D365 Customer Service',
+   problem:'Air Selangor\'s call centre handles hundreds of thousands of contacts annually — billing queries, supply outage reports, account changes, and complaints. High call volumes cause long wait times, poor customer experience, and significant staffing costs. Limited operating hours mean customers can\'t get help at evenings and weekends.',
+   solution:'Azure Bot Service powered by Azure OpenAI (GPT-4) handles customer interactions in English, Bahasa Malaysia, Mandarin, and Tamil 24/7. The AI resolves 70%+ of queries without human intervention, seamlessly escalating complex issues to agents via Dynamics 365 Customer Service with full conversation context. Proactive outage notifications via WhatsApp and SMS reduce inbound calls by 25%.',
+   msfull:'Azure Bot Service, Azure OpenAI Service, Dynamics 365 Customer Service, Azure Communication Services, Power Automate',
+   benefits:['40% reduction in call centre costs','24/7 multilingual service availability','70% query self-resolution rate','Proactive outage communication','Seamless human escalation','25% inbound call volume reduction'],
+   savings:'RM 5–10M/yr',timeline:'6–9 months',roi:'350%'},
+  {icon:'📱',title:'Intelligent Billing & Dispute Resolution',brief:'AI resolves billing disputes in hours instead of days, improving customer satisfaction while reducing operational cost.',ms:'Azure OpenAI + Dynamics 365 + Power Automate',
+   problem:'Billing disputes take an average of 5–7 days to resolve due to manual investigation workflows, multiple system checks, and sequential approval processes. High dispute volumes consume significant customer service capacity. Delayed resolutions damage customer trust and generate regulatory complaints.',
+   solution:'Azure OpenAI analyses billing dispute details, automatically retrieves relevant consumption history, identifies the root cause, and proposes a resolution — all in seconds. Dynamics 365 automates resolution workflows, with Power Automate triggering billing adjustments, refunds, or meter inspection work orders. Resolution time drops from 7 days to under 4 hours.',
+   msfull:'Azure OpenAI Service, Dynamics 365 Customer Service, Power Automate, Power BI, Azure ML',
+   benefits:['60% reduction in resolution time','7 days → 4 hours for disputes','35% reduction in repeat contacts','Improved CSAT scores','Automated billing adjustments','Regulatory complaint reduction'],
+   savings:'RM 3–5M/yr',timeline:'6–9 months',roi:'280%'},
+  {icon:'📈',title:'Customer Churn Prediction & Proactive Retention',brief:'AI identifies at-risk commercial customers and triggers proactive engagement before complaints escalate.',ms:'Azure ML + Dynamics 365 + Power BI',
+   problem:'Air Selangor lacks the ability to proactively identify customers most likely to escalate complaints, reduce consumption, or disconnect service (particularly commercial accounts). Customer dissatisfaction is only visible after it has already damaged the relationship and potentially generated regulatory attention.',
+   solution:'Azure Machine Learning builds churn prediction models using billing patterns, consumption anomalies, complaint history, and service interaction data. High-risk accounts are automatically flagged in Dynamics 365 for proactive outreach by customer relationship managers. Power BI dashboards track retention programme effectiveness and CSAT trends by segment.',
+   msfull:'Azure Machine Learning, Dynamics 365 Customer Service, Power BI, Azure Synapse Analytics, Power Automate',
+   benefits:['15% reduction in complaint escalations','Proactive at-risk account engagement','Improved NPS scores','Better commercial account retention','Data-driven retention strategies','Reduced regulatory complaints'],
+   savings:'RM 2–4M/yr',timeline:'9–12 months',roi:'220%'},
+  {icon:'💬',title:'Hyper-personalised Customer Communications',brief:'AI generates personalised water-saving tips, billing insights, and service updates for each of 8.6 million consumers.',ms:'Azure OpenAI + D365 Marketing + Azure AI',
+   problem:'Air Selangor\'s customer communications are generic — the same messages broadcast to 8.6 million consumers regardless of their consumption behaviour, property type, or service history. Generic communications have low engagement rates and miss opportunities to promote conservation, reduce demand peaks, and build loyalty.',
+   solution:'Azure OpenAI generates personalised communication content for each customer segment — water-saving recommendations based on actual consumption patterns, personalised bill analysis, proactive alerts for abnormal usage (potential leak), and tailored conservation campaign messages. Dynamics 365 Marketing orchestrates delivery across email, SMS, and the Air Selangor app.',
+   msfull:'Azure OpenAI Service, Dynamics 365 Marketing, Azure AI, Azure ML, Power Automate',
+   benefits:['35% improvement in communication engagement','Personalised conservation tips at scale','Abnormal usage early warning alerts','Reduced peak demand through behavioural nudges','Brand loyalty improvement','ESG-aligned conservation outcomes'],
+   savings:'RM 2–3M/yr',timeline:'6–9 months',roi:'200%'},
+  {icon:'🌐',title:'Self-Service Digital Portal with AI',brief:'AI-powered self-service portal enabling 8.6 million consumers to manage accounts, track usage, and resolve issues without calling.',ms:'Azure OpenAI + Power Apps + Azure Bot Service',
+   problem:'A significant proportion of Air Selangor customers still rely on phone or in-person channels for routine transactions — account updates, bill payments, meter readings, and complaint submission. This drives high call volumes and walk-in traffic, consuming costly agent time for tasks that could be fully automated digitally.',
+   solution:'Microsoft Power Apps delivers a mobile-first self-service portal integrated with Azure OpenAI for natural language assistance. Customers can view real-time consumption, pay bills, submit meter readings, report leaks, track outage restoration, and request service changes — all without calling. AI proactively surfaces insights like potential leaks or savings opportunities on each customer\'s dashboard.',
+   msfull:'Microsoft Power Apps, Azure OpenAI Service, Azure Bot Service, Azure IoT Hub, Dynamics 365',
+   benefits:['30% reduction in inbound calls','60% increase in digital channel adoption','24/7 account self-management','Real-time consumption tracking','Leak self-reporting with AI triage','Reduced cost-to-serve per customer'],
+   savings:'RM 3–6M/yr',timeline:'9–12 months',roi:'300%'},
+],
+hr:[
+  {icon:'🎯',title:'AI-powered Talent Acquisition & Screening',brief:'AI automates resume screening, skills matching, and interview scheduling — cutting time-to-hire by 50%.',ms:'Microsoft Viva + Azure AI + D365 HR + M365 Copilot',
+   problem:'Air Selangor\'s HR team manually screens hundreds of applications for each technical role, with inconsistent evaluation criteria introducing bias and consuming significant recruiter time. Time-to-hire for critical engineering roles averages 60–90 days, causing operational gaps. Employer brand is not effectively communicated to engineering graduates.',
+   solution:'Azure AI analyses applications against structured competency frameworks, ranking candidates objectively across technical skills, qualifications, and cultural indicators. Microsoft 365 Copilot assists HR managers in drafting job descriptions and offer letters. Dynamics 365 HR orchestrates automated interview scheduling, status notifications, and onboarding workflows.',
+   msfull:'Microsoft Viva, Azure AI, Dynamics 365 HR, Microsoft 365 Copilot, Microsoft Teams',
+   benefits:['50% reduction in time-to-hire','Objective bias-reduced screening','Consistent competency evaluation','Automated interview scheduling','Improved candidate experience','Better quality-of-hire metrics'],
+   savings:'RM 2–4M/yr',timeline:'6–9 months',roi:'200%'},
+  {icon:'📊',title:'Employee Performance & Skills Analytics',brief:'AI provides managers with real-time performance insights and identifies skills gaps across Air Selangor\'s 5,000+ workforce.',ms:'Microsoft Viva Insights + Power BI + Azure ML',
+   problem:'Performance management at Air Selangor relies on annual review cycles with limited data — reviews are subjective, delayed, and miss real-time performance signals. Skills gap analysis is ad-hoc rather than systematic, making workforce planning for digital transformation difficult. High-performing employees are not identified and retained proactively.',
+   solution:'Microsoft Viva Insights aggregates anonymised productivity signals, collaboration patterns, and engagement metrics to provide managers with continuous performance visibility. Azure Machine Learning identifies skills gaps at team and individual level, automatically recommending development actions. Power BI workforce dashboards support evidence-based talent decisions.',
+   msfull:'Microsoft Viva Insights, Power BI, Azure Machine Learning, Dynamics 365 HR, Microsoft Teams',
+   benefits:['20% improvement in workforce productivity','Continuous vs annual performance visibility','Data-driven skills gap identification','Early high-performer identification','Reduced regrettable attrition','Evidence-based promotion decisions'],
+   savings:'RM 3–5M/yr',timeline:'6–9 months',roi:'220%'},
+  {icon:'🎓',title:'AI Learning & Development Recommendations',brief:'Personalised AI learning paths close skills gaps for each employee — improving training effectiveness by 30%.',ms:'Microsoft Viva Learning + Azure AI + M365 Copilot',
+   problem:'Air Selangor\'s L&D programmes deliver the same generic training to all staff regardless of individual skills gaps or career aspirations. Training completion rates are low, retention of learning is poor, and critical digital skills (data analytics, IoT, AI literacy) needed for transformation are not being built fast enough.',
+   solution:'Microsoft Viva Learning powered by Azure AI creates personalised learning journeys for each employee based on their role, current skills assessment, career goals, and Air Selangor\'s strategic capability requirements. Microsoft 365 Copilot assists subject-matter experts in creating training content. AI tracks learning progress and adjusts recommendations dynamically.',
+   msfull:'Microsoft Viva Learning, Azure AI, Microsoft 365 Copilot, Microsoft Teams, Power BI',
+   benefits:['30% improvement in training effectiveness','Personalised learning for 5,000+ staff','Rapid digital skills building','Higher training completion rates','Reduced external training spend','AI literacy across the organisation'],
+   savings:'RM 2–3M/yr',timeline:'6–9 months',roi:'200%'},
+  {icon:'📅',title:'Intelligent Workforce Planning & Scheduling',brief:'AI optimises shift scheduling and resource allocation across operations and field teams — reducing overtime costs by 25%.',ms:'Azure ML + Power Apps + Microsoft Teams',
+   problem:'Shift scheduling for Air Selangor\'s operations and field maintenance teams is done manually by supervisors, resulting in suboptimal staffing levels (over-staffed in slow periods, under-staffed in peak periods), excessive overtime costs, and staff burnout. Demand variability due to emergencies and planned outages makes manual scheduling inadequate.',
+   solution:'Azure Machine Learning forecasts staffing demand based on operational schedules, historical patterns, seasonal factors, and planned maintenance work orders. Power Apps provides a mobile scheduling interface for supervisors while Microsoft Teams integrates shift notifications and swap requests. AI automatically proposes optimal rosters minimising overtime while meeting operational requirements.',
+   msfull:'Azure Machine Learning, Power Apps, Microsoft Teams, Power Automate, Power BI',
+   benefits:['25% reduction in overtime costs','Optimal staffing for all shifts','Fairer workload distribution','Reduced emergency scheduling gaps','Staff satisfaction improvement','Compliance with working hour regulations'],
+   savings:'RM 2–4M/yr',timeline:'6–9 months',roi:'250%'},
+  {icon:'💚',title:'Employee Wellbeing & Sentiment Intelligence',brief:'AI monitors workforce wellbeing signals to identify burnout risk and improve engagement — reducing absenteeism by 20%.',ms:'Microsoft Viva Insights + Azure AI + Teams',
+   problem:'Air Selangor operates 24/7 with shift workers in physically and mentally demanding roles. Workforce burnout, high absenteeism, and unplanned sick leave disrupt operational continuity. HR lacks early warning signals for declining engagement or wellbeing before they manifest as absenteeism, poor performance, or resignation.',
+   solution:'Microsoft Viva Insights analyses anonymised collaboration patterns, working hours, and engagement signals to identify burnout risk at team level — without invasive individual monitoring. Azure AI processes aggregated employee survey data to surface sentiment themes. Managers receive private, confidential wellbeing insights with recommended actions to support their teams.',
+   msfull:'Microsoft Viva Insights, Azure AI, Microsoft Teams, Dynamics 365 HR, Power BI',
+   benefits:['20% reduction in absenteeism','Early burnout risk identification','Improved employee engagement scores','Reduced regrettable resignations','Safer working environment','Better manager-employee relationships'],
+   savings:'RM 2–3M/yr',timeline:'6–9 months',roi:'200%'},
+]
+};
+
+const savings = [
+  {icon:'💧',title:'NRW Reduction',amt:'RM 60–100M/yr',bar:85,desc:'AI leak detection and smart metering targeting 5–10% NRW improvement. Air Selangor\'s current NRW ~30% → target 20–25%. Every 1% NRW reduction = ~RM 10–15M recovered revenue.'},
+  {icon:'⚡',title:'Energy Optimisation',amt:'RM 20–35M/yr',bar:60,desc:'AI pump scheduling and pressure optimisation achieving 15–20% energy reduction. Water treatment and distribution account for 30–40% of Air Selangor\'s total operational cost.'},
+  {icon:'🔧',title:'Predictive Maintenance',amt:'RM 20–30M/yr',bar:55,desc:'30% reduction in unplanned maintenance costs through AI-powered failure prediction across 500+ facilities and 80,000+ assets. Emergency repair cost avoided.'},
+  {icon:'🛒',title:'Procurement Optimisation',amt:'RM 15–25M/yr',bar:45,desc:'5–8% savings on procurement spend via AI vendor selection, demand forecasting for chemicals and materials, and automated contract intelligence reducing legal advisory costs.'},
+  {icon:'💸',title:'Revenue Assurance',amt:'RM 10–20M/yr',bar:40,desc:'AI billing analytics and revenue leakage detection recovering 3–5% of unbilled or under-billed consumption. Improved meter accuracy and intelligent anomaly detection.'},
+  {icon:'👥',title:'Customer Service Efficiency',amt:'RM 8–15M/yr',bar:32,desc:'40–50% reduction in call centre costs through AI chatbots, self-service portals, and automated billing dispute resolution. Improved CSAT reducing escalations.'},
+  {icon:'💼',title:'Finance & HR Automation',amt:'RM 5–10M/yr',bar:22,desc:'Automation of financial reporting, fraud detection, accounts payable, and HR processes. 70% reduction in manual processing time across finance and HR departments.'},
+  {icon:'🌱',title:'Sustainability & Compliance',amt:'RM 5–10M/yr',bar:20,desc:'Reduced regulatory fines through proactive compliance monitoring, energy savings contributing to carbon reduction, and optimised chemical usage in water treatment.'},
+];
+
+const msSolutions = [
+  {icon:'🌐',name:'Azure IoT Hub',short:'Real-time sensor connectivity',
+   desc:'Connects thousands of IoT sensors across Air Selangor\'s treatment plants, pump stations, and distribution network. Processes real-time telemetry from 10,000+ monitoring points, enabling instant anomaly detection, operational awareness, and the data foundation for all AI models.'},
+  {icon:'🔷',name:'Azure Digital Twins',short:'Virtual network replica',
+   desc:'Creates a real-time virtual replica of Air Selangor\'s entire water network — from source to tap. Digital twins enable simulation of infrastructure changes, demand scenarios, and failure events before committing to physical interventions, saving millions in suboptimal decisions.'},
+  {icon:'🧠',name:'Azure Machine Learning',short:'Predictive AI models',
+   desc:'Builds, trains, and deploys machine learning models for NRW prediction, demand forecasting, water quality monitoring, and equipment failure detection. Automated ML pipelines ensure models continuously improve with new data, becoming more accurate over time.'},
+  {icon:'✨',name:'Azure OpenAI Service',short:'Generative AI & Copilot',
+   desc:'Powered by GPT-4, Azure OpenAI enables Air Selangor\'s AI chatbot, contract intelligence, document summarisation, and Copilot-assisted decision-making. Natural language interfaces make AI accessible to all staff — not just data scientists.'},
+  {icon:'📊',name:'Power BI',short:'Analytics & dashboards',
+   desc:'Real-time operational and financial dashboards for executives, operational teams, and regulators. Visualises NRW trends, water quality metrics, financial KPIs, and maintenance performance. Natural language Q&A enables any manager to query data without technical skills.'},
+  {icon:'🔧',name:'Dynamics 365',short:'Field service & CRM',
+   desc:'AI-optimised work order scheduling, predictive maintenance workflows, field technician route optimisation, and 360° customer relationship management. Dynamics 365 Field Service reduces technician travel time by 25% and improves first-time fix rates across all maintenance operations.'},
+  {icon:'💼',name:'Microsoft 365 Copilot',short:'AI-powered productivity',
+   desc:'An AI assistant embedded across Word, Excel, Teams, Outlook, and PowerPoint. Helps Air Selangor staff draft reports, analyse financial data, summarise meetings, and accelerate daily workflows by 30–40%. Available to all 5,000+ staff with an M365 licence.'},
+  {icon:'⚡',name:'Azure Stream Analytics',short:'Real-time data processing',
+   desc:'Processes millions of IoT data points per second from smart meters, pressure sensors, and quality monitors across the distribution network. Real-time pattern detection enables instant alerts for abnormal conditions — from sudden pressure drops to water quality deviations.'},
+  {icon:'🤖',name:'Azure Bot Service',short:'Intelligent chatbots',
+   desc:'Powers Air Selangor\'s customer service AI assistant, handling billing enquiries, outage notifications, account management, and complaint resolution 24/7 in English, Bahasa Malaysia, Mandarin, and Tamil. Processes 70%+ of contacts without human agent involvement.'},
+  {icon:'📄',name:'AI Document Intelligence',short:'Document automation',
+   desc:'Automatically extracts and processes data from invoices, contracts, inspection reports, and regulatory forms with 99%+ accuracy. Reduces manual data entry by 80%, enables intelligent contract search, and accelerates procurement and finance processing cycles significantly.'},
+  {icon:'💚',name:'Microsoft Viva',short:'Employee experience',
+   desc:'Employee experience platform with AI-powered insights into workforce wellbeing, productivity, skills gaps, and learning recommendations. Helps Air Selangor retain top talent, build digital capabilities, and proactively address burnout risk — critical during the AI transformation journey.'},
+  {icon:'🔄',name:'Power Automate',short:'Workflow automation',
+   desc:'Automates repetitive workflows across procurement, finance, HR, and operations without requiring custom code. Connects 200+ enterprise systems, enabling rapid automation of approval workflows, notifications, data synchronisation, and exception handling at enterprise scale.'},
+];
+
+// ── RENDER USE CASES ───────────────────────────────────────────────────────
+function renderUseCases(){
+  const tabsEl = document.getElementById('deptTabs');
+  const gridsEl = document.getElementById('ucGrids');
+
+  depts.forEach((d,di)=>{
+    // Tab
+    const tab = document.createElement('button');
+    tab.className = 'dtab' + (di===0?' active':'');
+    tab.id = 'tab-'+d.key;
+    tab.innerHTML = `${d.icon} ${d.label}`;
+    tab.style.cssText = di===0 ? `background:${d.color};color:#fff;border-color:${d.color}` : '';
+    tab.onclick = ()=>showDept(d.key, d.color);
+    tabsEl.appendChild(tab);
+
+    // Grid
+    const grid = document.createElement('div');
+    grid.className = 'uc-grid' + (di===0?' active':'');
+    grid.id = 'grid-'+d.key;
+
+    useCases[d.key].forEach((uc,i)=>{
+      const card = document.createElement('div');
+      card.className = 'uc-card';
+      card.style.cssText = `--dept-color:${d.color}`;
+      card.innerHTML = `
+        <style>.uc-card[data-dept="${d.key}"]::before{background:${d.color}}</style>
+        <span class="uc-num">${String(di*5+i+1).padStart(2,'0')}</span>
+        <span class="uc-icon">${uc.icon}</span>
+        <h3>${uc.title}</h3>
+        <p>${uc.brief}</p>
+        <div class="uc-badges">
+          <span class="ms-badge">🔵 ${uc.ms}</span>
+          <span class="sav-badge">💰 ${uc.savings}</span>
+        </div>
+        <span class="click-hint">🔍 Click to explore →</span>`;
+      card.style.setProperty('--dept-color', d.color);
+      // add top border color inline
+      card.style.borderTop = `5px solid ${d.color}`;
+      card.onclick = ()=>openUCModal(uc, d.label, d.color);
+      grid.appendChild(card);
+    });
+
+    gridsEl.appendChild(grid);
+  });
+}
+
+function showDept(key, color){
+  depts.forEach(d=>{
+    const tab = document.getElementById('tab-'+d.key);
+    const grid = document.getElementById('grid-'+d.key);
+    if(d.key===key){
+      tab.classList.add('active');
+      tab.style.background = d.color;
+      tab.style.color = '#fff';
+      tab.style.borderColor = d.color;
+      grid.classList.add('active');
+    } else {
+      tab.classList.remove('active');
+      tab.style.background = '';
+      tab.style.color = '';
+      tab.style.borderColor = '';
+      grid.classList.remove('active');
+    }
+  });
+}
+
+// ── USE CASE MODAL ─────────────────────────────────────────────────────────
+function openUCModal(uc, deptLabel, color){
+  document.getElementById('m-icon').textContent = uc.icon;
+  document.getElementById('m-title').textContent = uc.title;
+  const dept = document.getElementById('m-dept');
+  dept.textContent = deptLabel;
+  dept.style.background = color;
+  document.getElementById('m-problem').textContent = uc.problem;
+  document.getElementById('m-solution').textContent = uc.solution;
+  document.getElementById('m-ms').textContent = uc.msfull;
+  const benEl = document.getElementById('m-benefits');
+  benEl.innerHTML = uc.benefits.map(b=>`<div class="m-benefit">${b}</div>`).join('');
+  document.getElementById('m-sav').textContent = uc.savings;
+  document.getElementById('m-time').textContent = uc.timeline;
+  document.getElementById('m-roi').textContent = uc.roi;
+  document.getElementById('ucModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeUCModal(e){ if(e.target===e.currentTarget){ closeUCModalBtn(); }}
+function closeUCModalBtn(){
+  document.getElementById('ucModal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// ── SAVINGS ────────────────────────────────────────────────────────────────
+function renderSavings(){
+  const el = document.getElementById('savGrid');
+  savings.forEach(s=>{
+    el.innerHTML += `
+      <div class="sav-item">
+        <h4>${s.icon} ${s.title}</h4>
+        <div class="sav-amt">${s.amt}</div>
+        <div class="sav-bar-bg"><div class="sav-bar" data-w="${s.bar}"></div></div>
+        <p>${s.desc}</p>
+      </div>`;
+  });
+  // Animate bars when in view
+  const barObs = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.querySelectorAll('.sav-bar').forEach(b=>{
+          b.style.width = b.dataset.w + '%';
+        });
+        barObs.unobserve(e.target);
+      }
+    });
+  },{threshold:.3});
+  barObs.observe(el);
+}
+
+// ── MS SOLUTIONS ───────────────────────────────────────────────────────────
+function renderMS(){
+  const el = document.getElementById('msGrid');
+  msSolutions.forEach(ms=>{
+    const card = document.createElement('div');
+    card.className = 'ms-card';
+    card.innerHTML = `<span class="mi">${ms.icon}</span><h4>${ms.name}</h4><p>${ms.short}</p>`;
+    card.onclick = ()=>openMSModal(ms);
+    el.appendChild(card);
+  });
+}
+function openMSModal(ms){
+  document.getElementById('ms-icon').textContent = ms.icon;
+  document.getElementById('ms-title').textContent = ms.name;
+  document.getElementById('ms-desc').textContent = ms.desc;
+  document.getElementById('msModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeMSModal(e){ if(e.target===e.currentTarget) closeMSModalBtn(); }
+function closeMSModalBtn(){
+  document.getElementById('msModal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// ── INIT ───────────────────────────────────────────────────────────────────
+renderUseCases();
+renderSavings();
+renderMS();
+
+// Observe newly rendered fade-in elements
+document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+
+// ESC key close modals
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){
+    closeUCModalBtn();
+    closeMSModalBtn();
+  }
+});
+</script>
+</body>
+</html>
